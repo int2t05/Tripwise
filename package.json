@@ -67,7 +67,13 @@
     "vitest": "5.0.5"
   },
   "overrides": {
-    "@electron/get": "5.1.0"
+    "@electron/get": "5.1.0",
+    "app-builder-lib": {
+      "tar": "8.0.2"
+    },
+    "node-gyp": {
+      "tar": "8.0.2"
+    }
   },
   "allowScripts": {
     "electron-winstaller@5.4.0": true
